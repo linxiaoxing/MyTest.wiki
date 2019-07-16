@@ -1,4 +1,6 @@
 adjust、Appsflyer、TUNE、アプリの計測ツール3選
+https://roboma.io/blog/marketing/mobile-app-tracking-adjust-appsflyer-tune/
+
 アプリの計測
  シェア
 ツイート2
