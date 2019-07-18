@@ -1,1 +1,1 @@
-jeanboydev/Android-ReadTheFuckingSourceCode
+https://github.com/jeanboydev/Android-ReadTheFuckingSourceCode
