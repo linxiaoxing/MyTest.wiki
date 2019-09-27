@@ -1,3 +1,6 @@
+## **Android 通知栏Notification的整合 全面学习 （一个DEMO让你完全了解它）**
+比较旧：https://blog.csdn.net/vipzjyno1/article/details/25248021
+
 ## **Android通知栏(Notification)介绍及使用**
 2018年04月08日 15:50:13 cyt_victory 阅读数 18961更多
 分类专栏： Android demo
